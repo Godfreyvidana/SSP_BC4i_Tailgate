@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+startup.log
+startup2.log
+
+# Panel data (images, videos, PDFs, captures - do NOT commit)
+panel_data/
+
+# Temp frames & OCR debug crops
+temp_frames/
+temp_ocr_crops/
+
+# Unused / experimental model weights
+models/best.pt
+models/serial.pt
+models/yolov11/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Debug files & test scripts
+debug_*.jpg
+debug_*.png
+test_*.py
+
+# Experimental / scratch
+models/New/
+serial_captures/
+
+# pytest
+.pytest_cache/
